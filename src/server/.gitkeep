@@ -1,0 +1,4 @@
+UITransitions is a client-only rendering concern, so this folder is intentionally empty.
+It's kept (with this file, since git doesn't track empty directories) to mirror the
+shared/server/client layout Rojo projects in this repo family use, and as a reserved spot
+if a server-side companion (e.g. server-authoritative menu gating) is ever added.
